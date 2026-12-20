@@ -1,33 +1,48 @@
-<div align="left">
-
-  <img src="https://github.com/user-attachments/assets/77898c0d-7079-48af-a914-a44630c846ae" alt="Profile Picture" width="150" />
-
-</div>
+<img align="right" src="https://github.com/user-attachments/assets/77898c0d-7079-48af-a914-a44630c846ae" alt="تبا للبرمجة" width="210" />
 
 # Hey, I'm Abu-El-Ela 🧑‍💻
 
-A passionate Artificial Intelligence student focusing on Backend Development, problem-solving, and continuous self-improvement.
+**AI Student @ MTI University** — Exploring the intersection of **IoT**, **Computer Networks**, and **Artificial Intelligence**.
 
-Currently exploring:
+Focused on building practical connected systems, understanding how networks work under the hood, and continuous self-improvement.
 
-- ☕ Backend Development (Java & Spring Boot)
-- 🤖 Artificial Intelligence & Machine Learning
-- 🏆 Problem Solving
-- ⚽ anything interesting
+<br clear="right"/>
 
 ---
 
-### Tech
+### 🔭 Currently Exploring
 
-![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/JAVA-007396?style=for-the-badge&logo=java&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL_SERVER-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white) ![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)
+- 📡 **Internet of Things (IoT)** — Embedded systems, sensors, and smart prototypes
+- 🌐 **Computer Networks** — Network infrastructure, protocols, and servers
+- 🤖 **Artificial Intelligence & ML** — Turning data into practical solutions
+- 🏆 **Problem Solving** — Sharpening algorithms and core fundamentals
 
 ---
 
+### 🛠️ Tech Stack
 
+**Languages & Databases**
 
-<WritingBlock id="58321" variant="standard">
+![Python](https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=4B8BBE)
+![C++](https://img.shields.io/badge/C++-161B22?style=for-the-badge&logo=cplusplus&logoColor=659AD2)
+![SQL Server](https://img.shields.io/badge/SQL_Server-161B22?style=for-the-badge)
 
-### About Me
+**IoT, Networking & Tools**
 
-- I am an AI student at MTI University.
-- I survive on coffee and fixing exceptions ☕
+![ESP32](https://img.shields.io/badge/ESP32-161B22?style=for-the-badge&logo=espressif&logoColor=E7352C)
+![Arduino](https://img.shields.io/badge/Arduino-161B22?style=for-the-badge&logo=arduino&logoColor=00979D)
+![MQTT](https://img.shields.io/badge/MQTT-161B22?style=for-the-badge&logo=mqtt&logoColor=C084FC)
+![Git](https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=FFFFFF)
+
+---
+
+### ⚡ About Me
+
+```yaml
+name: Abu-El-Ela
+university: MTI University (Artificial Intelligence)
+interests: [IoT, Computer Networks, AI, Football ⚽]
+fuel: Coffee ☕
+status: Surviving on coffee, fixing exceptions, and debugging connections
+```
