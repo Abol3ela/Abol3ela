@@ -53,7 +53,7 @@ Focused on building practical connected systems, understanding how networks work
 ### ⚡ About Me
 
 ```yaml
-name: Abu-El-Ela
+name: Abu-El-Ela Magdy
 university: MTI University (Artificial Intelligence)
 interests: [IoT, Computer Networks, AI]
 fuel: Coffee ☕
